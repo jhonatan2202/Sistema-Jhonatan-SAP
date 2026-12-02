@@ -1,0 +1,35 @@
+<%- include('../partials/header') %>
+
+<main class="container my-2 flex-grow-1">
+  <h1 class="fg-accent fs-6x1 text-center">
+    ESTOU NA PÁGINA DE EDIÇÃO UM TUTOR
+  </h1>
+
+  <!-- CRIAR O FORMULARIO DE EDIÇÃO -->
+  <div class="d-flex flex-column">
+    <!-- ACTIONS - FALA A ROTA QUE O BOTÃO VAI ENVIAR AS INFORMAÇÕES -->
+    <form
+      action="/tutor/editar/<%= tutorEditado.id_tutores %>"
+      method="post"
+    >
+      <!-- CAIXINHA DE TITULO -->
+      <div class="form-group">
+        <label for="nome">Nome: </label>
+        <input type="text" name="nome" id="nome" class="form-control" required value="<%= tutorEditado.nome %>"/>
+      </div>
+
+    <!-- CAIXINHA DE AUTOR -->
+      <div class="form-group">
+        <label for="cpf">CPF: </label>
+        <input type="text" name="cpf" id="cpf" class="form-control" required value="<%= tutorEditado.cpf %>"/>
+      </div>
+
+    <!-- BOTÃO DE ENVIO -->
+      <button type="submit" class="btn-subtle theme-success mt-3">
+        Editar Tutor
+        </button>
+        </form>
+     </div>
+</main>
+
+<%- include('../partials/footer') %>

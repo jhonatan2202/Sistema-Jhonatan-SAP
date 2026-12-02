@@ -48,12 +48,12 @@ app.get("/login", (req,res) =>{
 
 // CRIAÇÃO DAS ROTAS
 
-// IMPORTAR AS ROTAS DE USUÁRIO E LIVRO
+// IMPORTAR AS ROTAS
 const usuarioRoutes = require("./router/usuarioRoutes.js")
 app.use("/usuarios", usuarioRoutes)
 
-const livroRoutes = require("./router/livroRoutes.js")
-app.use("/livro", livroRoutes)
+const tutorRoutes = require("./router/tutorRoutes.js")
+app.use("/tutor", tutorRoutes)
 
 // ROTAS PÚBLICAS
 app.get("/", (req, res) => {
