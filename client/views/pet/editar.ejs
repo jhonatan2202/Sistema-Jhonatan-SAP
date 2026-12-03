@@ -1,0 +1,39 @@
+<%- include('../partials/header') %>
+
+<main class="container my-2 flex-grow-1">
+  <h1 class="fg-accent fs-6x1 text-center">
+    ESTOU NA PÁGINA DE EDIÇÃO UM PET
+  </h1>
+
+  <!-- CRIAR O FORMULARIO DE EDIÇÃO -->
+  <div class="d-flex flex-column">
+    <!-- ACTIONS - FALA A ROTA QUE O BOTÃO VAI ENVIAR AS INFORMAÇÕES -->
+    <form
+      action="/pet/editar/<%= petEditado.id_pets %>"
+      method="post"
+    >
+
+      <div class="form-group">
+        <label for="animal">Animal: </label>
+        <input type="text" name="animal" id="animal" class="form-control" required value="<%= petEditado.animal %>" />
+      </div>
+
+      <div class="form-group">
+        <label for="nome">Nome: </label>
+        <input type="text" name="nome" id="nome" class="form-control" required value="<%= petEditado.nome %>"/>
+      </div>
+
+      <div class="form-group">
+        <label for="nome">ID_tutor: </label>
+        <input type="number" name="tb_tutores_id_tutores" id="tb_tutores_id_tutores" class="form-control" required value="<%= petEditado.tb_tutores_id_tutores %>" />
+      </div>
+
+    <!-- BOTÃO DE ENVIO -->
+      <button type="submit" class="btn-subtle theme-success mt-3">
+        Editar Pet
+        </button>
+        </form>
+     </div>
+</main>
+
+<%- include('../partials/footer') %>

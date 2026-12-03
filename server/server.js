@@ -55,6 +55,9 @@ app.use("/usuarios", usuarioRoutes)
 const tutorRoutes = require("./router/tutorRoutes.js")
 app.use("/tutor", tutorRoutes)
 
+const petRoutes = require("./router/petRoutes.js")
+app.use("/pet", petRoutes)
+
 // ROTAS PÚBLICAS
 app.get("/", (req, res) => {
     res.render('index')

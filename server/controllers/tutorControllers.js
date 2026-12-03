@@ -56,8 +56,8 @@ module.exports = {
         }
         catch(erro){
             console.log(erro);
-            res.render("erro", {erro,mensagem: "Erro ao deletar o tutor"})
-        }
+            res.send("Erro ao deletar o tutor")
+}
     },
     // EDITAR
         renderizarEditar: async (req,res) =>{
