@@ -1,0 +1,39 @@
+<%- include('../partials/header') %>
+
+<main class="container my-2 flex-grow-1">
+  <h1 class="fg-accent fs-6x1 text-center">
+    ESTOU NA PÁGINA DE EDIÇÃO UM AGENDAMENTO
+  </h1>
+
+  <!-- CRIAR O FORMULARIO DE EDIÇÃO -->
+  <div class="d-flex flex-column">
+    <!-- ACTIONS - FALA A ROTA QUE O BOTÃO VAI ENVIAR AS INFORMAÇÕES -->
+    <form
+      action="/agendamento/editar/<%= agendamentoEditado.id_agendamento %>"
+      method="post"
+    >
+
+      <div class="form-group">
+        <label for="data_do_agendamento">Data do Agendamento: </label>
+        <input type="date" name="data_do_agendamento" id="data_do_agendamento" class="form-control" required />
+      </div>
+
+      <div class="form-group">
+        <label for="tb_pets_id_pets">ID_pet: </label>
+        <input type="number" name="tb_pets_id_pets" id="tb_pets_id_pets" class="form-control" required />
+      </div>
+
+      <div class="form-group">
+        <label for="tb_tutores_id_tutores">ID_tutor: </label>
+        <input type="number" name="tb_tutores_id_tutores" id="tb_tutores_id_tutores" class="form-control" required />
+      </div>
+
+    <!-- BOTÃO DE ENVIO -->
+      <button type="submit" class="btn-subtle theme-success mt-3">
+        Editar Agendamento
+        </button>
+        </form>
+     </div>
+</main>
+
+<%- include('../partials/footer') %>

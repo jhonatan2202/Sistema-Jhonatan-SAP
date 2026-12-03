@@ -56,7 +56,7 @@ module.exports = {
         }
         catch(erro){
             console.log(erro);
-            res.send("Erro ao deletar o pet")
+            res.send("Erro ao deletar o pet, pois ele está vinculado a um agendamento")
 }
     },
     // EDITAR

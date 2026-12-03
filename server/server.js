@@ -58,6 +58,9 @@ app.use("/tutor", tutorRoutes)
 const petRoutes = require("./router/petRoutes.js")
 app.use("/pet", petRoutes)
 
+const agendamentoRoutes = require("./router/agendamentoRoutes.js")
+app.use("/agendamento", agendamentoRoutes)
+
 // ROTAS PÚBLICAS
 app.get("/", (req, res) => {
     res.render('index')
